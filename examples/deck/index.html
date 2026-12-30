@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080808">
+<title>Shuffle can feel repetitive.</title>
+<link rel="stylesheet" href="../../shuffle.css">
+<link rel="stylesheet" href="deck.css"></head>
+<body>
+<div id="frame">
+
+<main id="stage" aria-label="Presentation"></main>
+<footer>
+ <div class="presenter"><div class="cover small"></div><div><strong id="name"></strong><span id="role"></span></div><div class="playing" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div>
+ <div class="centre">
+  <div class="transport">
+   <button data-icon="prev" id="prev" title="Previous slide (↑)" aria-label="Previous slide"></button>
+   <button data-icon="back" id="back" title="Back one step (←)" aria-label="Back one step"></button>
+   <button data-icon="play" id="advance" title="Next step (Space or →)" aria-label="Next step"></button>
+   <button data-icon="right" id="forward" title="Forward one step (→)" aria-label="Forward one step"></button>
+   <button data-icon="next" id="next" title="Next slide (↓)" aria-label="Next slide"></button>
+  </div>
+  <nav><b id="page">01</b><div id="progress"></div><b>12</b></nav>
+ </div>
+ <div class="utility">
+  <button id="notes" data-icon="note" title="Speaking order (N)" aria-label="Speaking order"></button>
+  <button id="list" data-icon="list" title="Slide list (Q)" aria-label="Slide list"></button>
+  <button id="help" data-icon="help" title="Shortcuts (?)" aria-label="Keyboard shortcuts"></button>
+  <button id="full" data-icon="full" title="Full screen (F)" aria-label="Full screen"></button>
+ </div>
+</footer>
+<div id="overlay" hidden><aside role="dialog" aria-labelledby="drawerTitle" aria-modal="true"><div class="drawerHead"><h2 id="drawerTitle"></h2><button data-icon="close" aria-label="Close" id="close"></button></div><div id="drawerContent"></div></aside></div>
+<div id="live" aria-live="polite" class="sr"></div>
+</div>
+<script src="../../src/shuffle.js"></script>
+<script src="deck.js"></script></body></html>
